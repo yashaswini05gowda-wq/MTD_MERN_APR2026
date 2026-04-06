@@ -1,0 +1,17 @@
+MERN - Full Stack
+
+client    -> server    -> db
+(frontend)  (backend)    persistent store
+UI          App logic
+
+client : React JS | Angular | Vue JS
+     (Javascript| Typescript)
+     UI: HTML/CSS, Bootstrap
+server: JS (express JS) | Py (Fast/Flask/Django) | Java (SB) | C# | Go
+    (REST API)
+Db: RDBMS(SQL): oracle,sql server, mysql, sqlite, postgres
+    No SQL: Mongo, Cassandra
+
+MERN - Full Stack   
+    client   ->   server              -> db
+    React JS ->   Express JS/ Node JS -> Mongo DB
